@@ -54,49 +54,17 @@ const unitProfiles = {
     roles: "Recce, Sniper, Rifleman"
   },
 
-  "unit-para": {
-    title: "PARACHUTE REGIMENT",
-    description:
-      "The Parachute Regiment provides UKJSFG with an airborne infantry element capable of rapid deployment and coordinated ground operations.",
-    duties: [
-      "Airborne operations",
-      "Rapid deployment",
-      "Infantry manoeuvres",
-      "Securing and defending objectives"
-    ],
-    roles: "Rifleman, Medic, Gunner, AT, Recce"
-  },
-
-  "unit-marines": {
-    title: "ROYAL MARINE COMMANDOS",
-    description:
-      "The Royal Marine Commandos provide versatile commando infantry capabilities for ground, coastal and amphibious missions.",
-    duties: [
-      "Amphibious operations",
-      "Commando infantry missions",
-      "Coastal reconnaissance",
-      "Joint operations"
-    ],
-    roles: "Rifleman, Medic, Gunner, AT, Recce"
-  },
-
-  "unit-raf": {
-    title: "RAF REGIMENT",
-    description:
-      "The RAF Regiment provides ground combat and force protection capabilities, supporting UKJSFG aviation and deployed operations.",
-    duties: [
-      "Airfield defence",
-      "Force protection",
-      "Landing-zone security",
-      "Ground patrols"
-    ],
-    roles: "Rifleman, Medic, Gunner, AT"
+  "unit-psc": {
+    title: "PRE-SELECTION CADRE (PSC)",
+    description: "The shared personnel development pathway for UKJSFG recruits preparing for either Special Forces selection or independent Flight.",
+    duties: ["Foundational in-game training", "Personnel development", "Teamwork and communication", "Preparation for the chosen career pathway"],
+    roles: "Candidates and instructors"
   },
 
   "unit-flight": {
     title: "658 SQUADRON — FLIGHT",
     description:
-      "658 Squadron provides UKJSFG with aviation support, including troop transport, aerial reconnaissance and operational insertion and extraction.",
+      "658 Squadron is an independent aviation element. Personnel complete BCT and Pre-Selection Cadre training before aviation development; SF selection is not required.",
     duties: [
       "Helicopter transport",
       "Troop insertion and extraction",
@@ -242,7 +210,7 @@ const roleProfiles = {
       "Flight navigation",
       "Air-to-ground communication"
     ],
-    training: "Flight assessment and aircraft familiarisation."
+    training: "BCT, Pre-Selection Cadre training and aviation assessment."
   },
 
   "role-copilot": {
@@ -254,7 +222,7 @@ const roleProfiles = {
       "Aircraft systems support",
       "Crew coordination"
     ],
-    training: "Flight familiarisation and crew coordination."
+    training: "BCT, Pre-Selection Cadre training and crew familiarisation."
   },
 
   "role-sniper": {
