@@ -129,6 +129,20 @@ unitModal?.addEventListener("click", event => {
    ========================================= */
 
 const roleProfiles = {
+  "role-grenadier": {
+    title: "GRENADIER",
+    description: "A specialist in-game support role within UKJSFG ground elements, using the grenade-launcher gameplay mechanics to support the team's objectives.",
+    duties: ["Supporting team objectives in simulated operations", "Managing assigned in-game equipment", "Coordinating with the team leader", "Maintaining safe and responsible gameplay"],
+    training: "Unit integration and specialist in-game equipment familiarisation. Qualification requirements to be confirmed by UKJSFG Command."
+  },
+
+  "role-tac-comms": {
+    title: "TACTICAL COMMUNICATIONS (TAC COMMS)",
+    description: "Responsible for maintaining clear and organised in-game communications between personnel, command and supporting elements.",
+    duties: ["Maintaining radio discipline during gameplay", "Relaying mission updates and messages", "Supporting coordination between ground elements and Flight", "Assisting with in-game communications equipment"],
+    training: "Unit integration, radio familiarisation and communications assessment. Qualification requirements to be confirmed by UKJSFG Command."
+  },
+
   "role-rifleman": {
     title: "RIFLEMAN",
     description: "The backbone of UKJSFG ground operations. Riflemen work as part of a team to complete objectives and support their section.",
