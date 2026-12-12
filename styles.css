@@ -328,3 +328,7 @@
   outline: 2px solid #b6222b;
   outline-offset: 3px;
 }
+
+/* Operation REORG */
+.reorg-unit-intro,.reorg-path{background:var(--panel,#111719);border:1px solid var(--line,#343c3e);padding:clamp(20px,4vw,44px)}
+.reorg-unit-intro h3,.reorg-path h3{font:800 clamp(30px,4vw,52px)/1 'Barlow Condensed',sans-serif;margin:12px 0;color:#e7e9e1}.reorg-unit-intro p,.reorg-path p{color:#b8c0bb;line-height:1.6}.reorg-path{margin-bottom:24px}.reorg-foundation{max-width:620px;margin:24px auto;display:grid;gap:10px}.reorg-stage{border:1px solid #485044;background:#1b211b;padding:13px 16px}.reorg-stage summary{cursor:pointer;font:700 19px 'Barlow Condensed',sans-serif;letter-spacing:.6px}.reorg-stage summary span{color:#a3b18a;margin-right:12px}.reorg-stage p{margin:10px 0 0;font-size:14px}.reorg-split{text-align:center;color:#a3b18a;font-size:28px}.reorg-branches{display:grid;grid-template-columns:1fr 1fr;gap:20px}.reorg-branch{display:grid;gap:10px;border-top:3px solid #87986e;padding-top:12px;align-content:start}.reorg-branch h4{font:800 23px 'Barlow Condensed',sans-serif;margin:0}.reorg-branch.flight{border-color:#7595af}.reorg-branch.flight .reorg-stage{background:#19232c;border-color:#425a70}.reorg-branch.flight summary span{color:#9cb9d0}.reorg-note{font-size:13px;margin-top:24px}.reorg-stage summary:focus-visible{outline:2px solid #bbc8a4;outline-offset:4px}@media(max-width:700px){.reorg-branches{grid-template-columns:1fr}.reorg-branch h4{font-size:21px}}

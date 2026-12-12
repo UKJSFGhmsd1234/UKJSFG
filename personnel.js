@@ -51,13 +51,13 @@ const UKJSFG_PERSONNEL = {
   "hylandar": {
     "title": "RSM HYLANDAR",
     "rank": "Regimental Sergeant Major",
-    "unit": "Royal Marines Commandos / SFSG",
-    "position": "Co-Owner & SFSG Command",
+    "unit": "Special Air Service (SAS)",
+    "position": "Co-Owner & Administrator",
     "photo": "hylandar.jpg",
     "bio": [
       "Regimental Sergeant Major Hylandar serves as the Co-Owner of the United Kingdom Joint Special Forces Group (UKJSFG), holding a senior leadership position within the group's command structure.",
-      "Alongside his responsibilities as Co-Owner, Hylandar oversees the Special Forces Support Group (SFSG) element of UKJSFG, providing command and direction across its associated units.",
-      "His role includes supporting the coordination of SFSG personnel, operational organisation, training standards and recruitment of new members.",
+      "Alongside his responsibilities as Co-Owner, Hylandar represents the Special Air Service (SAS) within the group's command structure.",
+      "His role includes supporting the coordination of personnel, organisational development, training standards and recruitment of new members.",
       "Working alongside the Owner and wider command staff, Hylandar supports the continued organisation, development and operational effectiveness of UKJSFG."
     ],
     "roles": [
@@ -68,7 +68,7 @@ const UKJSFG_PERSONNEL = {
       "BCT Instructor",
       "Badged Sniper",
       "Junior Command",
-      "SFSG Option"
+      "Former support-group qualification (legacy)"
     ],
     "quals": [
       "Jump Wings",
@@ -76,8 +76,8 @@ const UKJSFG_PERSONNEL = {
       "Pistol ACMT",
       "AR ACMT",
       "Marksman ACMT",
-      "RMCDO Stable Belt",
-      "SFSG Stable Belt"
+      "RMCDO Stable Belt (legacy)",
+      "Former support-group stable belt (legacy)"
     ],
     "aviation": [],
     "awards": [
