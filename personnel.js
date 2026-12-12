@@ -51,13 +51,13 @@ const UKJSFG_PERSONNEL = {
   "hylandar": {
     "title": "RSM HYLANDAR",
     "rank": "Regimental Sergeant Major",
-    "unit": "Pre-Selection Cadre (PSC)",
-    "position": "Co-Owner & Pre-Selection Cadre Command",
+    "unit": "Special Air Service (SAS)",
+    "position": "Co-Owner & Administrator",
     "photo": "hylandar.jpg",
     "bio": [
       "Regimental Sergeant Major Hylandar serves as the Co-Owner of the United Kingdom Joint Special Forces Group (UKJSFG), holding a senior leadership position within the group's command structure.",
-      "Alongside his responsibilities as Co-Owner, Hylandar oversees the Pre-Selection Cadre, supporting personnel development and preparation for the Special Forces and Flight pathways.",
-      "His role includes supporting the coordination of cadre personnel, organisational development, training standards and recruitment of new members.",
+      "Alongside his responsibilities as Co-Owner, Hylandar represents the Special Air Service (SAS) within the group's command structure.",
+      "His role includes supporting the coordination of personnel, organisational development, training standards and recruitment of new members.",
       "Working alongside the Owner and wider command staff, Hylandar supports the continued organisation, development and operational effectiveness of UKJSFG."
     ],
     "roles": [
