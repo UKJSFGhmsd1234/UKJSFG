@@ -22,3 +22,9 @@
 .personnel-awards summary span{font-size:11px;color:#b8c4b9}.personnel-awards .personnel-tags{margin-top:20px}
 .personnel-footnote{font-size:11px;color:#96aa99;margin:10px 0}
 @media(max-width:560px){.personnel-hero{grid-template-columns:100px 1fr;gap:15px}.personnel-hero img{width:100px;height:130px}.personnel-info{grid-template-columns:1fr}.personnel-modal-inner{padding:18px}.personnel-hero h2{font-size:28px}.personnel-kicker{font-size:9px}}
+
+.personnel-hero img[src$="/grae.webp"]{object-position:32% 65%}
+.personnel-hero img[src$="/hylandar.webp"]{object-position:50% 27%}
+.personnel-hero img[src$="/fubzy.webp"]{object-position:35% 50%}
+.personnel-hero img[src$="/kyles.webp"]{object-position:72% 44%}
+.personnel-hero img[src$="/menzy.webp"]{object-position:48% 42%}

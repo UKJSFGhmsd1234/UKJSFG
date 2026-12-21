@@ -5,7 +5,7 @@ const UKJSFG_PERSONNEL = {
     "rank": "Second Lieutenant",
     "unit": "Special Boat Service (SBS)",
     "position": "Owner & Lead Gamemaster",
-    "photo": "grae.jpg",
+    "photo": "grae.webp",
     "bio": [
       "Second Lieutenant Graeme serves as the Owner and Lead Gamemaster of the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Boat Service (SBS) within the group's command structure.",
       "As Owner, Graeme oversees the organisation and administration of UKJSFG, supporting the group's continued development and operational direction. He also assists with recruitment and welcoming new members into the group.",
@@ -53,7 +53,7 @@ const UKJSFG_PERSONNEL = {
     "rank": "Regimental Sergeant Major",
     "unit": "Special Air Service (SAS)",
     "position": "Co-Owner & Administrator",
-    "photo": "hylandar.jpg",
+    "photo": "hylandar.webp",
     "bio": [
       "Regimental Sergeant Major Hylandar serves as the Co-Owner of the United Kingdom Joint Special Forces Group (UKJSFG), holding a senior leadership position within the group's command structure.",
       "Alongside his responsibilities as Co-Owner, Hylandar represents the Special Air Service (SAS) within the group's command structure.",
@@ -100,7 +100,7 @@ const UKJSFG_PERSONNEL = {
     "rank": "Colour Sergeant",
     "unit": "Special Boat Service (SBS)",
     "position": "Administrator & Gamemaster Support",
-    "photo": "fubzy.jpg",
+    "photo": "fubzy.webp",
     "bio": [
       "Colour Sergeant Fubzy serves as an Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Boat Service (SBS).",
       "As part of the administrative team, Fubzy assists with the general management and day-to-day organisation of UKJSFG, supporting the wider command structure.",
@@ -136,7 +136,7 @@ const UKJSFG_PERSONNEL = {
     "rank": "Colour Sergeant",
     "unit": "Special Reconnaissance Regiment (SRR)",
     "position": "Administrator & Gamemaster Support",
-    "photo": "kyles.jpg",
+    "photo": "kyles.webp",
     "bio": [
       "Colour Sergeant Kyles serves as an Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Reconnaissance Regiment (SRR).",
       "As part of the administrative team, Kyles assists with the general management and day-to-day organisation of UKJSFG, supporting the wider command structure.",
@@ -174,7 +174,7 @@ const UKJSFG_PERSONNEL = {
     "rank": "Sergeant",
     "unit": "Special Air Service (SAS)",
     "position": "Administrator, Recruitment, Gamemaster Support & Web Developer",
-    "photo": "menzy.jpg",
+    "photo": "menzy.webp",
     "bio": [
       "Sergeant Menzy serves as an Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Air Service (SAS).",
       "As a member of the administrative team, Menzy supports the day-to-day management and organisation of UKJSFG, including recruitment, personnel administration and general community management.",
