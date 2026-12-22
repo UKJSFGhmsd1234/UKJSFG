@@ -100,7 +100,7 @@ const UKJSFG_PERSONNEL = {
     "rank": "Colour Sergeant",
     "unit": "Special Boat Service (SBS)",
     "position": "Administrator & Gamemaster Support",
-    "photo": "fubzy.webp",
+    "photo": "fubzy-profile.jpeg",
     "bio": [
       "Colour Sergeant Fubzy serves as an Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Boat Service (SBS).",
       "As part of the administrative team, Fubzy assists with the general management and day-to-day organisation of UKJSFG, supporting the wider command structure.",
