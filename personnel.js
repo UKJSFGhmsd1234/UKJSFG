@@ -132,16 +132,16 @@ const UKJSFG_PERSONNEL = {
     ]
   },
   "kyles": {
-    "title": "CSGT KYLES",
+    "title": "CSGT KYLE",
     "rank": "Colour Sergeant",
     "unit": "Special Reconnaissance Regiment (SRR)",
     "position": "Administrator & Gamemaster Support",
     "photo": "kyles.webp",
     "bio": [
-      "Colour Sergeant Kyles serves as an Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Reconnaissance Regiment (SRR).",
-      "As part of the administrative team, Kyles assists with the general management and day-to-day organisation of UKJSFG, supporting the wider command structure.",
-      "Alongside his administrative and Gamemaster duties, Kyles plays an active role in training and supporting new members, helping recruits develop the skills, teamwork and communication required within UKJSFG.",
-      "Kyles also provides Gamemaster assistance during the preparation, coordination and delivery of structured military simulation operations."
+      "Colour Sergeant Kyle serves as an Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Reconnaissance Regiment (SRR).",
+      "As part of the administrative team, Kyle assists with the general management and day-to-day organisation of UKJSFG, supporting the wider command structure.",
+      "Alongside his administrative and Gamemaster duties, Kyle plays an active role in training and supporting new members, helping recruits develop the skills, teamwork and communication required within UKJSFG.",
+      "Kyle also provides Gamemaster assistance during the preparation, coordination and delivery of structured military simulation operations."
     ],
     "roles": [
       "Range Instructor",
@@ -170,13 +170,13 @@ const UKJSFG_PERSONNEL = {
     ]
   },
   "menzy": {
-    "title": "SGT MENZY",
-    "rank": "Sergeant",
+    "title": "CSGT MENZY",
+    "rank": "Colour Sergeant",
     "unit": "Special Air Service (SAS)",
     "position": "Administrator, Recruitment, Gamemaster Support & Web Developer",
     "photo": "menzy.webp",
     "bio": [
-      "Sergeant Menzy serves as an Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Air Service (SAS).",
+      "Colour Sergeant Menzy serves as an Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Air Service (SAS).",
       "As a member of the administrative team, Menzy supports the day-to-day management and organisation of UKJSFG, including recruitment, personnel administration and general community management.",
       "Menzy provides Gamemaster assistance, supporting the preparation, coordination and delivery of structured military simulation operations and training activities.",
       "Menzy also undertakes development and maintenance of the official UKJSFG website, contributing to the group's online presence, personnel records and presentation of operational information."
