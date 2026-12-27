@@ -1,0 +1,26 @@
+.devs-main{max-width:1600px;margin:auto;padding:64px 7vw 100px;min-height:70vh}
+.devs-heading{border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:32px}
+.devs-heading h1{font:800 clamp(54px,8vw,100px)/.9 'Barlow Condensed',sans-serif;letter-spacing:1px;margin:0 0 15px}
+.devs-heading p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+.devs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.devs-card{background:var(--panel);border:1px solid var(--line);text-align:left;padding:0;display:block;color:var(--text);overflow:hidden;min-width:0}
+.devs-card:hover{border-color:var(--olive)}
+.devs-cover{aspect-ratio:16/9;width:100%;object-fit:cover;background:var(--panel2)}
+.devs-card-title{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:17px;font:700 23px/1.1 'Barlow Condensed',sans-serif}
+.devs-card-title span:last-child{color:var(--olive);font-size:30px;line-height:1}
+.devs-viewer{color:var(--text);background:#101713;border:1px solid var(--line);padding:20px;width:min(1200px,96vw);max-width:96vw;max-height:94vh;overflow:auto}
+.devs-viewer::backdrop{background:#020504e8}
+.devs-viewer header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 14px}
+.devs-viewer h2{font:700 clamp(22px,4vw,32px)/1 'Barlow Condensed',sans-serif;margin:0}
+.devs-viewer button{background:#18221a;color:var(--text);border:1px solid var(--line);min-width:44px;min-height:44px}
+.devs-stage{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px}
+.devs-stage img{width:100%;max-height:62vh;aspect-ratio:16/9;object-fit:contain;background:#060907}
+.devs-stage button{font-size:34px}
+#devs-counter{text-align:center;margin:10px;color:var(--muted);font-size:13px}
+.devs-thumbs{display:flex;gap:8px;overflow:auto;padding:3px}
+.devs-thumbs button{padding:2px;flex:0 0 90px;min-width:0}
+.devs-thumbs button[aria-current=true]{border-color:#c2d8ae;outline:1px solid #c2d8ae}
+.devs-thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:950px){.devs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.devs-main{padding:44px 6vw 64px}.devs-grid{grid-template-columns:1fr;gap:16px}.devs-viewer{padding:10px}.devs-stage{grid-template-columns:36px minmax(0,1fr) 36px;gap:3px}.devs-stage button{min-width:36px}.devs-thumbs button{flex-basis:72px}}
+
