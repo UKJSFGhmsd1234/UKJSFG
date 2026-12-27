@@ -347,3 +347,7 @@
 .personnel-card[data-personnel="fubzy"] img{object-position:53% 40%}
 .personnel-card[data-personnel="kyles"] img{object-position:72% 44%}
 .personnel-card[data-personnel="menzy"] img{object-position:48% 42%}
+
+/* Keep the expanded site navigation usable at intermediate widths. */
+@media(min-width:951px) and (max-width:1200px){.nav{gap:14px;padding-inline:3vw}.nav nav{gap:12px}.nav nav a{white-space:nowrap}.nav-join{padding-inline:12px}}
+
