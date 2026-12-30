@@ -1,5 +1,6 @@
 /* UKJSFG Media Centre data. Edit this file to add images and operations. */
 window.UKJSFG_MEDIA = {
+  // Append new images at the end; the gallery displays them newest-first.
   homeBase: [
     {src:'assets/media/home-base/home-base-01.jpg',title:'Aviation & personnel',category:'aviation'},
     {src:'assets/media/home-base/home-base-02.jpg',title:'Aviation showcase',category:'aviation'},
@@ -31,4 +32,5 @@ window.UKJSFG_MEDIA = {
   ]
 };
 /* ADD FUTURE OPERATION: copy one object above, choose a unique id,
-   and supply its real date, units, summary and actual uploaded image paths. */
+   and supply its real date, units, summary and actual uploaded image paths.
+   Insert the newest operation at the top; append new images within each operation. */
