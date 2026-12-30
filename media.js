@@ -14,7 +14,8 @@ $('close-lightbox').addEventListener('click',()=>dialog.close());$('previous-ima
 dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
 document.addEventListener('keydown',event=>{if(!dialog.open)return;if(event.key==='ArrowLeft')step(-1);if(event.key==='ArrowRight')step(1);});
 function renderHome(category='all'){
- const images=data.homeBase.filter(x=>category==='all'||x.category===category);
+ // Gallery entries are appended in upload order; display newest first.
+ const images=data.homeBase.filter(x=>category==='all'||x.category===category).reverse();
  gallery.replaceChildren();
  images.forEach((item,i)=>{const button=node('button','media-tile');button.type='button';button.setAttribute('aria-label',`View ${item.title}`);const image=node('img');image.src=item.src;image.alt=item.title;image.loading=i<4?'eager':'lazy';button.append(image);const overlay=node('span','tile-caption',item.title);button.append(overlay);button.addEventListener('click',()=>openImages(images,i));gallery.append(button);});
  if(!images.length)gallery.append(node('p','empty','No media in this category yet.'));
@@ -38,7 +39,7 @@ function operationCard(op){
  const expand=node('button','dossier-button','VIEW DOSSIER +');expand.type='button';expand.setAttribute('aria-expanded','false');
  const dossier=node('div','dossier');dossier.hidden=true;
  const summary=node('p','',op.summary||'Mission summary awaiting UKJSFG records.');dossier.append(summary);
- if(op.images?.length){const pics=node('div','dossier-images');op.images.forEach((image,i)=>{const b=node('button','dossier-thumb');b.type='button';const img=node('img');img.src=image.src;img.alt=image.title||op.name;img.loading='lazy';b.append(img);b.addEventListener('click',()=>openImages(op.images,i));pics.append(b);});dossier.append(pics);}else dossier.append(node('p','awaiting','Photographs awaiting upload.'));
+ if(op.images?.length){const pics=node('div','dossier-images');const images=[...op.images].reverse();images.forEach((image,i)=>{const b=node('button','dossier-thumb');b.type='button';const img=node('img');img.src=image.src;img.alt=image.title||op.name;img.loading='lazy';b.append(img);b.addEventListener('click',()=>openImages(images,i));pics.append(b);});dossier.append(pics);}else dossier.append(node('p','awaiting','Photographs awaiting upload.'));
  expand.addEventListener('click',()=>{dossier.hidden=!dossier.hidden;expand.setAttribute('aria-expanded',String(!dossier.hidden));expand.textContent=dossier.hidden?'VIEW DOSSIER +':'CLOSE DOSSIER −';});
  info.append(expand);article.append(art,info,dossier);return article;
 }
