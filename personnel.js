@@ -13,29 +13,42 @@ const UKJSFG_PERSONNEL = {
       "Alongside these responsibilities, Graeme holds specialist qualifications across several operational disciplines, including aviation, medical support and weapons training."
     ],
     "roles": [
-      "Team Medic",
-      "Anti-Tank Specialist",
-      "Sharpshooter",
-      "Range Instructor",
-      "Instructor",
+      "Patrol Medic (BATLS)",
+      "Anti-Armour Specialist",
+      "Patrol Sharpshooter",
+      "UKSF Sniper",
+      "Badged Operator",
+      "SF Mobility Operator",
+      "Fast-Rope Operator (FRIES)",
+      "Counter-Terrorism / CQB (CRW)",
+      "Range Conducting Officer (RCO)",
+      "Directing Staff (DS)",
+      "Training Staff",
       "Junior Command",
-      "SF Option"
+      "Swimmer Canoeist (SC)",
+      "Special Forces Boat Operator",
+      "SDV Pilot / Coxswain",
+      "Diver",
+      "Air Integration Specialist (AIS)"
     ],
     "quals": [
-      "Jump Wings",
+      "Military Parachutist (Static Line)",
+      "Military Freefall Parachutist",
       "Driving Licence",
       "SBS Stable Belt",
       "Pistol ACMT",
-      "AR ACMT",
-      "Marksman ACMT"
+      "Rifle ACMT",
+      "Marksman ACMT",
+      "Officer Commissioning"
     ],
     "aviation": [
-      "Pilot",
-      "Lynx Pilot",
-      "NH-90 Pilot",
-      "Huey Pilot",
-      "Little Bird Pilot",
-      "AC130 Pilot"
+      "Rotary-Wing Pilot",
+      "Lynx / Wildcat Pilot",
+      "NH90 Medium Transport",
+      "UH-1H Light Transport",
+      "MH-6 Little Bird Pilot",
+      "AC130 Pilot",
+      "RPAS Pilot / Sensor Operator"
     ],
     "awards": [
       "3 Month CGB",
@@ -45,7 +58,9 @@ const UKJSFG_PERSONNEL = {
       "Gogland OSM",
       "Afghanistan Medal",
       "Egypt Defence Medal",
-      "Ukraine Defence Medal"
+      "Ukraine Defence Medal",
+      "General Service Medal 2008",
+      "Royal Navy Long Service & Good Conduct"
     ]
   },
   "fubzy": {
@@ -61,18 +76,26 @@ const UKJSFG_PERSONNEL = {
       "Fubzy also provides Gamemaster assistance during the preparation, coordination and delivery of structured military simulation operations."
     ],
     "roles": [
-      "Team Medic",
-      "Demolitions Specialist",
+      "Patrol Medic (BATLS)",
+      "Demolitions & Breacher",
+      "Badged Operator",
+      "SF Mobility Operator",
+      "Fast-Rope Operator (FRIES)",
+      "Counter-Terrorism / CQB (CRW)",
+      "Training Staff",
+      "BCT Instructor",
       "Team IC Qualified",
-      "SF Option"
+      "Air Integration Specialist (AIS)"
     ],
     "quals": [
-      "Jump Wings",
+      "Military Parachutist (Static Line)",
+      "Military Freefall Parachutist",
       "Driving Licence",
       "SBS Stable Belt",
       "Pistol ACMT",
-      "AR ACMT",
-      "Marksman ACMT"
+      "Rifle ACMT",
+      "Marksman ACMT",
+      "Warrant Officer Command Course"
     ],
     "aviation": [],
     "awards": [
@@ -81,7 +104,8 @@ const UKJSFG_PERSONNEL = {
       "Gogland OSM",
       "Egypt Defence Medal",
       "Ukraine Defence Medal",
-      "Wounded in Combat Medal"
+      "Combat Wound Stripe",
+      "General Service Medal 2008"
     ]
   },
   "kyles": {
@@ -97,29 +121,39 @@ const UKJSFG_PERSONNEL = {
       "Kyle also provides Gamemaster assistance during the preparation, coordination and delivery of structured military simulation operations."
     ],
     "roles": [
-      "Range Instructor",
-      "Instructor",
-      "Rifleman",
+      "UKSF Sniper",
+      "Badged Operator",
+      "SF Mobility Operator",
+      "Fast-Rope Operator (FRIES)",
+      "Counter-Terrorism / CQB (CRW)",
+      "Range Conducting Officer (RCO)",
+      "Directing Staff (DS)",
+      "Training Staff",
       "BCT Instructor",
       "Team IC Qualified",
-      "SF Option"
+      "Air Integration Specialist (AIS)"
     ],
     "quals": [
-      "Jump Wings",
+      "Military Parachutist (Static Line)",
+      "Military Freefall Parachutist",
       "Driving Licence",
       "SRR Stable Belt",
       "Pistol ACMT",
-      "AR ACMT",
-      "Marksman ACMT"
+      "Rifle ACMT",
+      "Marksman ACMT",
+      "Warrant Officer Command Course"
     ],
-    "aviation": [],
+    "aviation": [
+      "RPAS Pilot / Sensor Operator"
+    ],
     "awards": [
       "3 Month CGB",
       "Mention in Dispatches",
       "Gogland OSM",
       "Egypt Defence Medal",
       "Ukraine Defence Medal",
-      "Wounded in Combat Medal"
+      "Combat Wound Stripe",
+      "General Service Medal 2008"
     ]
   },
   "menzy": {
@@ -135,21 +169,32 @@ const UKJSFG_PERSONNEL = {
       "Menzy also undertakes development and maintenance of the official UKJSFG website, contributing to the group's online presence, personnel records and presentation of operational information."
     ],
     "roles": [
-      "Team Medic",
-      "Demolitions Specialist",
-      "Range Instructor",
-      "Rifleman"
+      "Patrol Medic (BATLS)",
+      "Demolitions & Breacher",
+      "Badged Operator",
+      "SF Mobility Operator",
+      "Fast-Rope Operator (FRIES)",
+      "Counter-Terrorism / CQB (CRW)",
+      "Range Conducting Officer (RCO)",
+      "Training Staff",
+      "Recruitment",
+      "BCT Instructor",
+      "Air Integration Specialist (AIS)"
     ],
     "quals": [
-      "Jump Wings",
+      "Military Parachutist (Static Line)",
+      "Military Freefall Parachutist",
       "Driving Licence",
       "SAS Stable Belt",
       "Pistol ACMT",
-      "AR ACMT",
+      "Rifle ACMT",
       "Marksman ACMT",
-      "Team Medic ACMT"
+      "Team Medic ACMT",
+      "Senior Command Course (SCC)"
     ],
-    "aviation": [],
+    "aviation": [
+      "RPAS Pilot / Sensor Operator"
+    ],
     "awards": [
       "3 Month CGB",
       "6 Month CGB",
@@ -158,8 +203,76 @@ const UKJSFG_PERSONNEL = {
       "Gogland OSM",
       "Afghanistan Medal",
       "Egypt Defence Medal",
-      "Ukraine Defence Medal"
+      "Ukraine Defence Medal",
+      "Mention in Despatches (MiD)",
+      "General Service Medal 2008",
+      "OSM Russia",
+      "Combat Wound Stripe",
+      "UKSF Recruiting & Outreach"
     ]
+  },
+  "raptor": {
+    "title": "LA RAPTOR",
+    "rank": "Leading Airman",
+    "unit": "Fleet Air Arm (FAA)",
+    "position": "Mod Developer & Server Administrator",
+    "photo": "https://cdn.discordapp.com/emojis/1587997528878620792.webp?size=160",
+    "photoIsInsignia": true,
+    "bio": [
+      "RAPTOR is a member of UKJSFG’s Fleet Air Arm and the in-house development team. Their role includes mod development and supporting the server's administration."
+    ],
+    "roles": [
+      "Light Support Gunner (LSG)",
+      "Badged Operator",
+      "SF Mobility Operator",
+      "Fast-Rope Operator (FRIES)",
+      "Counter-Terrorism / CQB (CRW)",
+      "Swimmer Canoeist (SC)",
+      "Special Forces Boat Operator",
+      "SDV Pilot / Coxswain",
+      "Diver"
+    ],
+    "quals": [
+      "Military Parachutist (Static Line)",
+      "Military Freefall Parachutist",
+      "SBS Stable Belt",
+      "Pistol ACMT",
+      "Rifle ACMT"
+    ],
+    "aviation": [],
+    "awards": []
+  },
+  "delta": {
+    "title": "AB1 PLAINDELTA",
+    "rank": "AB1",
+    "unit": "Fleet Air Arm (FAA)",
+    "position": "Mod Developer & Server Administrator",
+    "photo": "https://cdn.discordapp.com/emojis/1587997528878620792.webp?size=160",
+    "photoIsInsignia": true,
+    "bio": [
+      "PLAINDELTA is a member of UKJSFG’s Fleet Air Arm and the in-house development team. Their role includes mod development and supporting the server's administration."
+    ],
+    "roles": [
+      "Grenadier",
+      "Anti-Armour Specialist",
+      "Badged Operator",
+      "SF Mobility Operator",
+      "Fast-Rope Operator (FRIES)",
+      "Counter-Terrorism / CQB (CRW)",
+      "Swimmer Canoeist (SC)",
+      "Special Forces Boat Operator",
+      "SDV Pilot / Coxswain",
+      "Diver"
+    ],
+    "quals": [
+      "Military Parachutist (Static Line)",
+      "Military Freefall Parachutist",
+      "SBS Stable Belt",
+      "Pistol ACMT",
+      "Rifle ACMT"
+    ],
+    "aviation": [],
+    "awards": []
   }
 };
 (() => {
@@ -175,7 +288,7 @@ const UKJSFG_PERSONNEL = {
     const p=UKJSFG_PERSONNEL[key]; if(!p) return;
     el('personnel-title').textContent=p.title;
     el('personnel-subtitle').textContent=p.position;
-    const photo=el('personnel-photo'); photo.src='assets/'+p.photo; photo.alt=p.title+' portrait';
+    const photo=el('personnel-photo'); photo.src=p.photoIsInsignia?p.photo:'assets/'+p.photo; photo.alt=p.photoIsInsignia?'Fleet Air Arm insignia':p.title+' portrait'; photo.classList.toggle('personnel-insignia',!!p.photoIsInsignia);
     el('personnel-info').replaceChildren();
     for(const [label,value] of [['RANK',p.rank],['UNIT',p.unit],['POSITION',p.position],['STATUS','Active']]) {
       const item=document.createElement('div');const small=document.createElement('small');small.textContent=label;const strong=document.createElement('strong');strong.textContent=value;item.append(small,strong);el('personnel-info').append(item);
@@ -189,7 +302,7 @@ const UKJSFG_PERSONNEL = {
   }
   document.querySelectorAll('.personnel-open').forEach(card => {
     card.addEventListener('click',()=>show(card.dataset.personnel));
-    card.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){e.preventDefault();show(card.dataset.personnel);} });
+    if (card.tagName!=='BUTTON') card.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){e.preventDefault();show(card.dataset.personnel);} });
   });
   modal.querySelector('.personnel-modal-close').addEventListener('click',()=>modal.close());
   modal.addEventListener('click',e=>{if(e.target===modal)modal.close();});
