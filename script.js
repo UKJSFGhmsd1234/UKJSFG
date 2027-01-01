@@ -56,15 +56,15 @@ const unitProfiles = {
 
   "unit-psc": {
     title: "PRE-SELECTION CADRE (PSC)",
-    description: "The shared personnel development pathway for UKJSFG recruits preparing for either Special Forces selection or independent Flight.",
+    description: "The shared personnel development pathway for UKJSFG recruits preparing for either Special Forces selection or the Fleet Air Arm.",
     duties: ["Foundational in-game training", "Personnel development", "Teamwork and communication", "Preparation for the chosen career pathway"],
     roles: "Candidates and instructors"
   },
 
   "unit-flight": {
-    title: "658 SQUADRON — FLIGHT",
+    title: "FLEET AIR ARM (FAA)",
     description:
-      "658 Squadron is an independent aviation element. Personnel complete BCT and Pre-Selection Cadre training before aviation development; SF selection is not required.",
+      "The Fleet Air Arm (FAA) is UKJSFG’s independent aviation element. Personnel complete BCT and Pre-Selection Cadre training before aviation development; SF selection is not required.",
     duties: [
       "Helicopter transport",
       "Troop insertion and extraction",

@@ -48,53 +48,6 @@ const UKJSFG_PERSONNEL = {
       "Ukraine Defence Medal"
     ]
   },
-  "hylandar": {
-    "title": "RSM HYLANDAR",
-    "rank": "Regimental Sergeant Major",
-    "unit": "Special Air Service (SAS)",
-    "position": "Co-Owner & Administrator",
-    "photo": "hylandar.webp",
-    "bio": [
-      "Regimental Sergeant Major Hylandar serves as the Co-Owner of the United Kingdom Joint Special Forces Group (UKJSFG), holding a senior leadership position within the group's command structure.",
-      "Alongside his responsibilities as Co-Owner, Hylandar represents the Special Air Service (SAS) within the group's command structure.",
-      "His role includes supporting the coordination of personnel, organisational development, training standards and recruitment of new members.",
-      "Working alongside the Owner and wider command staff, Hylandar supports the continued organisation, development and operational effectiveness of UKJSFG."
-    ],
-    "roles": [
-      "Demolitions Specialist",
-      "Range Instructor",
-      "Instructor",
-      "Recruitment",
-      "BCT Instructor",
-      "Badged Sniper",
-      "Junior Command",
-      "Former support-group qualification (legacy)"
-    ],
-    "quals": [
-      "Jump Wings",
-      "Driving Licence",
-      "Pistol ACMT",
-      "AR ACMT",
-      "Marksman ACMT",
-      "RMCDO Stable Belt (legacy)",
-      "Former support-group stable belt (legacy)"
-    ],
-    "aviation": [],
-    "awards": [
-      "Military Cross",
-      "3 Month CGB",
-      "6 Month CGB",
-      "9 Month CGB",
-      "Mention in Dispatches",
-      "Mention in Dispatches — Gogland",
-      "Gogland OSM",
-      "Egypt Defence Medal",
-      "Ukraine Defence Medal",
-      "Wounded in Combat Medal",
-      "Recruitment Medal",
-      "Army LSGC"
-    ]
-  },
   "fubzy": {
     "title": "CSGT FUBZY",
     "rank": "Colour Sergeant",
@@ -173,11 +126,11 @@ const UKJSFG_PERSONNEL = {
     "title": "CSGT MENZY",
     "rank": "Colour Sergeant",
     "unit": "Special Air Service (SAS)",
-    "position": "Administrator, Recruitment, Gamemaster Support & Web Developer",
+    "position": "Co-Owner, Administrator, Recruitment, Gamemaster Support & Web Developer",
     "photo": "menzy.webp",
     "bio": [
-      "Colour Sergeant Menzy serves as an Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Air Service (SAS).",
-      "As a member of the administrative team, Menzy supports the day-to-day management and organisation of UKJSFG, including recruitment, personnel administration and general community management.",
+      "Colour Sergeant Menzy serves as Co-Owner and Administrator within the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Air Service (SAS).",
+      "As Co-Owner, Menzy supports the day-to-day management and organisation of UKJSFG, including recruitment, personnel administration and general community management.",
       "Menzy provides Gamemaster assistance, supporting the preparation, coordination and delivery of structured military simulation operations and training activities.",
       "Menzy also undertakes development and maintenance of the official UKJSFG website, contributing to the group's online presence, personnel records and presentation of operational information."
     ],
