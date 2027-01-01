@@ -4,11 +4,11 @@ const UKJSFG_PERSONNEL = {
     "title": "2LT GRAE",
     "rank": "Second Lieutenant",
     "unit": "Special Boat Service (SBS)",
-    "position": "Owner & Lead Gamemaster",
+    "position": "Owner, Administrator, Lead Gamemaster & Mod Developer",
     "photo": "grae.webp",
     "bio": [
       "Second Lieutenant Graeme serves as the Owner and Lead Gamemaster of the United Kingdom Joint Special Forces Group (UKJSFG), representing the Special Boat Service (SBS) within the group's command structure.",
-      "As Owner, Graeme oversees the organisation and administration of UKJSFG, supporting the group's continued development and operational direction. He also assists with recruitment and welcoming new members into the group.",
+      "As Owner, Graeme oversees the organisation and administration of UKJSFG, supporting the group's continued development and operational direction. He also assists with recruitment and welcoming new members into the group, and develops in-house mods for UKJSFG.",
       "In his capacity as Lead Gamemaster, Graeme oversees the planning, coordination and delivery of structured military simulation operations, helping provide immersive experiences for personnel across the group's units.",
       "Alongside these responsibilities, Graeme holds specialist qualifications across several operational disciplines, including aviation, medical support and weapons training."
     ],
